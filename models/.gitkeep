@@ -1,0 +1,2 @@
+# Thư mục lưu checkpoint model sau khi fine-tune trên Colab.
+# Giải nén `best_vit5_summarizer` vào đường dẫn: models/best_vit5_summarizer/

@@ -1,0 +1,16 @@
+# Core Deep Learning & NLP
+torch>=2.1.0
+transformers>=4.45.0,<5.0.0
+datasets>=3.0.0
+accelerate>=0.34.0
+sentencepiece>=0.2.0
+
+# Evaluation & Visualization
+evaluate>=0.4.2
+rouge-score>=0.1.2
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Interactive Demo
+gradio>=4.44.0

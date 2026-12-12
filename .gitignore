@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Large Model Checkpoints & Hugging Face Cache (do not push heavy weights to GitHub)
+models/*
+!models/.gitkeep
+bart-cnn-summarizer/
+vit5-news-summarizer/
+best_bart_cnn_summarizer/
+best_vit5_summarizer/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Keep docs folder tracked
+docs/*
+!docs/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

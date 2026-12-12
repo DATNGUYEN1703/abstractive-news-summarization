@@ -1,0 +1,3 @@
+﻿Model,ROUGE-1,ROUGE-2,ROUGE-L,ROUGE-Lsum
+Baseline (Lead-3),40.12,17.28,24.72,32.81
+Fine-tuned (facebook/bart-base),39.92,17.6,27.11,36.64
