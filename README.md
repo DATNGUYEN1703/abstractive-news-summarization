@@ -29,7 +29,7 @@ abstractive-news-summarization/
 │   └── analyze_human_eval.py           # Aggregates current ratings and error-category counts
 ├── models/                             # Holds fine-tuned checkpoint (`best_bart_cnn_summarizer/`) from Colab
 ├── results/                            # Holds CSV metrics, training logs, and generated figures
-└── docs/                               # Reserved for the report and presentation (not included yet)
+└── docs/                               # Report and presentation are submitted separately
 ```
 
 ---
@@ -56,7 +56,7 @@ abstractive-news-summarization/
 Requires Python 3.10+:
 
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/DATNGUYEN1703/abstractive-news-summarization.git
 cd abstractive-news-summarization
 
 python -m venv .venv
