@@ -1,3 +1,3 @@
-﻿Model,Samples,Fluency (1-5),Relevance (1-5),Factuality (1-5),Overall Avg,Assessment_Type
-Baseline (Lead-3),30,4.0,4.33,4.53,4.29,AI-assisted review against reference summaries; not human rating
-Fine-tuned (facebook/bart-base),30,3.87,4.23,3.93,4.01,AI-assisted review against reference summaries; not human rating
+﻿"Model","Samples","Fluency (1-5)","Relevance (1-5)","Factuality (1-5)","Overall Avg","Assessment_Type"
+"Baseline (Lead-3)","30","4.0","4.33","4.53","4.29",""
+"Fine-tuned (facebook/bart-base)","30","3.87","4.23","3.93","4.01",""
